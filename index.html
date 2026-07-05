@@ -1,0 +1,1895 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Зеркала под заказ — Ставрополь</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --burgundy: #390517;
+  --bronze: #A38560;
+  --emerald: #16302B;
+  --deep-black: #03110D;
+  --ivory: #E0E0E0;
+  --bg: #03110D;
+  --surface: #0a1a15;
+  --surface-hover: #122923;
+  --text: #f0ece4;
+  --text-secondary: #a39e96;
+  --accent: #A38560;
+  --accent-dim: rgba(163, 133, 96, 0.12);
+  --accent-glow: rgba(163, 133, 96, 0.35);
+  --border: rgba(255,255,255,0.05);
+  --gold: #A38560;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background: linear-gradient(180deg, #03110D 0%, #0a1814 50%, #03110D 100%);
+  color: var(--text);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.wrap { max-width: 520px; margin: 0 auto; padding: 16px 14px 120px; }
+
+/* Навигация */
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 24px;
+  padding-top: 8px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: linear-gradient(180deg, #03110D 0%, #03110D 80%, transparent 100%);
+  padding-bottom: 12px;
+}
+.nav-btn {
+  padding: 10px 20px;
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.nav-btn:hover, .nav-btn.active {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: linear-gradient(135deg, rgba(163, 133, 96, 0.12), rgba(57, 5, 23, 0.1));
+  box-shadow: 0 0 24px rgba(163, 133, 96, 0.2);
+}
+
+/* Секции */
+.section { display: none; }
+.section.active { display: block; animation: fadeIn 0.4s ease; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Хедер */
+header { text-align: center; margin-bottom: 8px; padding-top: 8px; }
+header h1 { 
+  font-size: 26px; 
+  font-weight: 800; 
+  letter-spacing: -0.5px; 
+  background: linear-gradient(135deg, #f0ece4 0%, #c9a96e 25%, #A38560 50%, #390517 75%, #16302B 100%); 
+  -webkit-background-clip: text; 
+  -webkit-text-fill-color: transparent; 
+  margin-bottom: 8px; 
+}
+header .subtitle { font-size: 14px; color: var(--text-secondary); font-weight: 400; }
+header .tagline {
+  font-size: 12px;
+  color: var(--accent);
+  margin-top: 8px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+/* Герой */
+.hero {
+  background: linear-gradient(145deg, #0a1a15 0%, #122923 50%, #0f1a16 100%);
+  border-radius: 24px;
+  padding: 32px 20px;
+  margin: 20px 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(163, 133, 96, 0.08);
+}
+.hero::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; height: 3px;
+  background: linear-gradient(90deg, #390517, #A38560, #16302B, #03110D, #E0E0E0);
+  opacity: 0.9;
+}
+.hero h2 { font-size: 20px; font-weight: 700; margin-bottom: 12px; position: relative; }
+.hero p { font-size: 14px; color: var(--text-secondary); line-height: 1.6; margin-bottom: 20px; position: relative; }
+.hero-btn {
+  display: inline-block;
+  padding: 14px 32px;
+  background: linear-gradient(135deg, #390517 0%, #8c6f4e 30%, #A38560 60%, #c9a96e 100%);
+  color: #f0ece4;
+  border: none;
+  border-radius: 16px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 24px rgba(57, 5, 23, 0.4), 0 4px 24px rgba(163, 133, 96, 0.3);
+  transition: all 0.3s;
+  position: relative;
+}
+.hero-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 40px rgba(57, 5, 23, 0.5), 0 8px 40px rgba(163, 133, 96, 0.4); }
+
+/* Заголовки секций */
+.section-title {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 32px 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Бейджи */
+.badge-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 16px 0;
+}
+.badge {
+  font-size: 11px;
+  color: var(--text-secondary);
+  background: rgba(255,255,255,0.03);
+  padding: 6px 12px;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+}
+
+/* Каталог — карточки товаров */
+.catalog-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+@media (min-width: 520px) { .catalog-grid { grid-template-columns: 1fr 1fr 1fr; } }
+
+.product-card {
+  background: linear-gradient(145deg, #0a1a15 0%, #0f1f18 100%);
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(163, 133, 96, 0.08);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.5), 0 0 30px rgba(163, 133, 96, 0.1);
+  border-color: rgba(163, 133, 96, 0.2);
+}
+.product-img {
+  width: 100%;
+  aspect-ratio: 1;
+  background: linear-gradient(145deg, #0f1f1a 0%, #1a2e28 50%, #0f1f1a 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+.product-img svg { width: 70%; height: 70%; filter: drop-shadow(0 4px 12px rgba(0,0,0,0.5)); }
+.product-info { padding: 14px 12px; }
+.product-name { font-size: 13px; font-weight: 600; color: var(--text); margin-bottom: 4px; }
+.product-price { font-size: 14px; font-weight: 700; color: var(--accent); }
+.product-tag {
+  display: inline-block;
+  font-size: 10px;
+  color: var(--text-secondary);
+  background: rgba(255,255,255,0.03);
+  padding: 3px 8px;
+  border-radius: 6px;
+  margin-top: 6px;
+}
+
+/* Популярные размеры */
+.size-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.size-card {
+  background: linear-gradient(145deg, #0a1a15 0%, #0f1f18 100%);
+  border-radius: 14px;
+  padding: 16px 12px;
+  text-align: center;
+  border: 1px solid var(--border);
+  transition: all 0.2s;
+  cursor: pointer;
+}
+.size-card:hover {
+  border-color: var(--accent);
+  background: linear-gradient(135deg, rgba(163, 133, 96, 0.08), rgba(57, 5, 23, 0.05));
+}
+.size-card .dim { font-size: 16px; font-weight: 700; color: var(--text); margin-bottom: 4px; }
+.size-card .price { font-size: 13px; color: var(--accent); font-weight: 600; }
+.size-card .desc { font-size: 11px; color: var(--text-secondary); margin-top: 4px; }
+
+/* Преимущества */
+.benefits { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.benefit-card {
+  background: linear-gradient(145deg, #0a1a15 0%, #0f1f18 100%);
+  border-radius: 16px;
+  padding: 20px 14px;
+  text-align: center;
+  border: 1px solid var(--border);
+}
+.benefit-icon { font-size: 28px; margin-bottom: 10px; }
+.benefit-title { font-size: 13px; font-weight: 600; color: var(--text); margin-bottom: 4px; }
+.benefit-desc { font-size: 11px; color: var(--text-secondary); line-height: 1.5; }
+
+/* Отзывы */
+.review-card {
+  background: linear-gradient(145deg, #0a1a15 0%, #0f1f18 100%);
+  border-radius: 16px;
+  padding: 18px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+.review-header { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+.review-avatar {
+  width: 36px; height: 36px; border-radius: 50%;
+  background: linear-gradient(135deg, #390517, #A38560);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 14px; font-weight: 700; color: #fff;
+}
+.review-name { font-size: 13px; font-weight: 600; color: var(--text); }
+.review-stars { color: #c9a96e; font-size: 12px; }
+.review-text { font-size: 13px; color: var(--text-secondary); line-height: 1.6; }
+.review-product { font-size: 11px; color: var(--accent); margin-top: 8px; font-weight: 500; }
+
+/* CTA блок */
+.cta-block {
+  background: linear-gradient(180deg, #16302B 0%, #0a1814 40%, #070f0c 100%);
+  border-radius: 20px;
+  padding: 32px 24px;
+  text-align: center;
+  border: 1px solid rgba(163, 133, 96, 0.25);
+  margin: 32px 0;
+}
+.cta-block h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+.cta-block p { font-size: 13px; color: var(--text-secondary); margin-bottom: 20px; }
+.cta-row-flex { display: flex; gap: 10px; justify-content: center; }
+.cta-btn-small {
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s;
+}
+.cta-btn-calc {
+  background: linear-gradient(135deg, #390517 0%, #8c6f4e 30%, #A38560 60%, #c9a96e 100%);
+  color: #f0ece4;
+}
+.cta-btn-wa {
+  background: linear-gradient(135deg, #25D366, #128C7E);
+  color: #fff;
+}
+
+/* Футер */
+.footer {
+  text-align: center;
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-top: 40px;
+  opacity: 0.6;
+  line-height: 1.8;
+}
+.footer a { color: var(--accent); text-decoration: none; }
+
+/* ======== КАЛЬКУЛЯТОР ======== */
+.preview-box {
+  background: linear-gradient(145deg, #0a1a15 0%, #122923 50%, #0f1a16 100%);
+  border-radius: 24px;
+  padding: 20px 16px;
+  margin: 20px 0 24px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.preview-box::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; height: 3px;
+  background: linear-gradient(90deg, #390517, #A38560, #16302B, #03110D, #E0E0E0);
+  opacity: 0.9;
+}
+.preview-box::after {
+  content: '';
+  position: absolute; bottom: 0; left: 10%; right: 10%; height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(163, 133, 96, 0.3), transparent);
+}
+
+.mirror-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+  filter: drop-shadow(0 12px 24px rgba(0,0,0,0.6));
+}
+.mirror-svg { width: 100%; height: 100%; transition: all 0.4s ease; }
+
+.dim-labels {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 14px;
+  font-size: 12px;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.card {
+  background: linear-gradient(145deg, #0a1a15 0%, #0f1f18 100%);
+  border-radius: 18px;
+  padding: 20px 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.45), inset 0 1px 0 rgba(255,255,255,0.03);
+  border: 1px solid rgba(163, 133, 96, 0.08);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(163, 133, 96, 0.15), transparent);
+  opacity: 0.6;
+}
+
+.calc-card:nth-child(1) { background: linear-gradient(145deg, #070f0c 0%, #0c1814 100%); }
+.calc-card:nth-child(2) { background: linear-gradient(145deg, #08120f 0%, #0d1b17 100%); }
+.calc-card:nth-child(3) { background: linear-gradient(145deg, #091411 0%, #0e1d19 100%); }
+.calc-card:nth-child(4) { background: linear-gradient(145deg, #0a1512 0%, #0f1e1a 100%); }
+.calc-card:nth-child(5) { background: linear-gradient(145deg, #0b1713 0%, #101f1b 100%); }
+.calc-card:nth-child(6) { background: linear-gradient(145deg, #0c1815 0%, #11201c 100%); }
+.calc-card:nth-child(7) { background: linear-gradient(145deg, #0d1916 0%, #12211d 100%); }
+
+.card-title {
+  font-size: 11px; font-weight: 600; color: var(--text-secondary);
+  text-transform: uppercase; letter-spacing: 2px;
+  margin-bottom: 16px; display: flex; align-items: center; gap: 10px;
+}
+
+.shape-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+@media (min-width: 520px) { .shape-grid { grid-template-columns: 1fr 1fr 1fr; } }
+
+.shape-card {
+  padding: 12px 4px;
+  word-break: break-word;
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 10px; cursor: pointer;
+  text-align: center; font-size: 11px; font-weight: 500;
+  color: var(--text-secondary);
+  transition: all 0.2s ease;
+  position: relative;
+}
+.shape-card:hover { background: var(--surface-hover); border-color: rgba(255,255,255,0.1); }
+.shape-card.active {
+  border-color: var(--accent); color: var(--text);
+  background: linear-gradient(135deg, rgba(163, 133, 96, 0.12), rgba(57, 5, 23, 0.15));
+  box-shadow: 0 0 24px rgba(163, 133, 96, 0.2);
+}
+.shape-icon { width: 32px; height: 32px; margin: 0 auto 6px; }
+.shape-icon svg { width: 100%; height: 100%; }
+
+.size-row { display: flex; gap: 12px; }
+.size-field { flex: 1; }
+.size-field.hidden { display: none; }
+.size-field label { display: block; font-size: 11px; color: var(--text-secondary); margin-bottom: 8px; font-weight: 500; }
+.input-box {
+  display: flex; align-items: center;
+  background: rgba(255,255,255,0.02);
+  border: 1px solid var(--border);
+  border-radius: 12px; overflow: hidden;
+  transition: all 0.2s ease;
+}
+.input-box:focus-within { 
+  border-color: var(--accent); 
+  box-shadow: 0 0 16px rgba(163, 133, 96, 0.1);
+}
+.input-box input {
+  flex: 1; background: none; border: none;
+  padding: 12px 6px; font-size: 16px; font-weight: 600;
+  color: var(--text); text-align: center; outline: none;
+  width: 100%;
+}
+.input-box input::-webkit-outer-spin-button,
+.input-box input::-webkit-inner-spin-button { -webkit-appearance: none; }
+.input-btn {
+  width: 38px; height: 44px; background: none; border: none;
+  color: var(--text-secondary); font-size: 20px; cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  transition: color 0.2s, background 0.2s;
+}
+.input-btn:hover { color: var(--text); background: rgba(255,255,255,0.05); }
+
+.unit { font-size: 12px; color: var(--text-secondary); margin-left: 4px; }
+
+.toggle-row { display: flex; gap: 10px; }
+.toggle-btn {
+  flex: 1; padding: 12px 10px;
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 10px; cursor: pointer;
+  text-align: center; font-size: 13px; font-weight: 500;
+  color: var(--text-secondary);
+  transition: all 0.2s ease;
+}
+.toggle-btn:hover { background: var(--surface-hover); border-color: rgba(255,255,255,0.1); }
+.toggle-btn.active {
+  border-color: var(--accent); color: var(--accent);
+  background: linear-gradient(135deg, rgba(163, 133, 96, 0.12), rgba(57, 5, 23, 0.1));
+  box-shadow: 0 0 24px rgba(163, 133, 96, 0.2);
+}
+
+.opt-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.opt-grid-3 { grid-template-columns: 1fr 1fr 1fr; }
+
+.opt-card {
+  padding: 12px 6px;
+  word-break: break-word;
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 10px; cursor: pointer;
+  text-align: center; font-size: 12px; font-weight: 500;
+  color: var(--text-secondary);
+  transition: all 0.2s ease;
+}
+.opt-card:hover { background: var(--surface-hover); border-color: rgba(255,255,255,0.1); }
+.opt-card.active {
+  border-color: var(--accent); color: var(--text);
+  background: linear-gradient(135deg, rgba(163, 133, 96, 0.12), rgba(57, 5, 23, 0.1));
+  box-shadow: 0 0 24px rgba(163, 133, 96, 0.2);
+}
+.opt-card .tag { font-size: 11px; color: var(--text-secondary); font-weight: 500; margin-top: 2px; display: block; }
+.opt-card.active .tag { color: var(--accent); }
+
+.color-dot {
+  width: 36px; height: 36px; border-radius: 50%;
+  margin: 0 auto 8px;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.3);
+  transition: transform 0.3s;
+}
+.opt-card.active .color-dot { transform: scale(1.15); }
+.dot-warm { background: linear-gradient(135deg, #ffd89b, #ff9a3d); }
+.dot-cold { background: linear-gradient(135deg, #a8edea, #4facfe); }
+.dot-neutral { background: linear-gradient(135deg, #fff, #d0d0d0); }
+
+.facet-line {
+  height: 3px; background: #3a4a42; border-radius: 2px;
+  margin: 0 auto 8px; transition: all 0.3s;
+}
+.opt-card[data-facet="10"] .facet-line { height: 5px; background: #5a6a62; width: 60%; }
+.opt-card[data-facet="20"] .facet-line { height: 8px; background: #7a8a82; width: 60%; }
+.opt-card[data-facet="25"] .facet-line { height: 10px; background: #8a9a92; width: 60%; }
+
+.check-card {
+  display: flex; align-items: center; gap: 12px;
+  padding: 12px;
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 10px; cursor: pointer;
+  transition: all 0.2s ease;
+  margin-bottom: 10px;
+}
+.check-card:hover { background: var(--surface-hover); border-color: rgba(255,255,255,0.1); }
+.check-card.active {
+  border-color: var(--accent);
+  background: linear-gradient(135deg, rgba(163, 133, 96, 0.08), rgba(57, 5, 23, 0.08));
+  box-shadow: 0 0 24px rgba(163, 133, 96, 0.15);
+}
+.check-card .info { flex: 1; }
+.check-card .info .name { font-size: 14px; font-weight: 600; color: var(--text); }
+.check-card .info .desc { font-size: 12px; color: var(--text-secondary); margin-top: 2px; }
+.check-card .price { font-size: 14px; font-weight: 700; color: var(--gold); }
+.check-card .check-circle {
+  width: 22px; height: 22px; border-radius: 50%;
+  border: 2px solid rgba(255,255,255,0.2);
+  display: flex; align-items: center; justify-content: center;
+  transition: all 0.2s;
+  flex-shrink: 0;
+}
+.check-card.active .check-circle {
+  background: linear-gradient(135deg, #A38560, #390517); 
+  border-color: var(--accent);
+  box-shadow: 0 0 8px var(--accent-glow);
+}
+.check-card .check-circle::after {
+  content: '✓'; font-size: 13px; font-weight: 800; color: var(--ivory); opacity: 0; transform: scale(0); transition: all 0.2s;
+}
+.check-card.active .check-circle::after { opacity: 1; transform: scale(1); }
+
+.calc-btn {
+  width: 100%; padding: 16px;
+  background: linear-gradient(135deg, #390517 0%, #8c6f4e 30%, #A38560 60%, #c9a96e 100%);
+  color: #f0ece4; border: none;
+  border-radius: 16px;
+  font-size: 16px; font-weight: 700;
+  cursor: pointer; margin-top: 8px;
+  box-shadow: 0 4px 24px rgba(57, 5, 23, 0.4), 0 4px 24px rgba(163, 133, 96, 0.3);
+  transition: all 0.3s ease;
+  position: relative;
+  letter-spacing: 0.5px;
+  overflow: hidden;
+}
+.calc-btn::before {
+  content: '';
+  position: absolute; top: 0; left: -100%; width: 100%; height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
+  transition: left 0.5s;
+}
+.calc-btn:hover { 
+  box-shadow: 0 8px 40px rgba(57, 5, 23, 0.5), 0 8px 40px rgba(163, 133, 96, 0.4);
+  transform: translateY(-2px);
+}
+.calc-btn:hover::before { left: 100%; }
+.calc-btn:active { transform: scale(0.98); }
+
+.result {
+  display: none;
+  margin-top: 24px;
+  animation: slideUp 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.result.show { display: block; }
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(30px) scale(0.95); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.result-card {
+  background: linear-gradient(180deg, #16302B 0%, #0a1814 40%, #070f0c 100%);
+  border-radius: 20px; padding: 32px 24px;
+  text-align: center;
+  border: 1px solid rgba(163, 133, 96, 0.25);
+  box-shadow: 0 0 60px rgba(163, 133, 96, 0.12), 0 0 40px rgba(57, 5, 23, 0.15), inset 0 1px 0 rgba(255,255,255,0.04);
+  position: relative;
+  overflow: hidden;
+}
+.result-card::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: linear-gradient(90deg, #390517, #A38560, #16302B, #E0E0E0);
+  opacity: 0.8;
+}
+
+.result-label { font-size: 11px; color: var(--accent); text-transform: uppercase; letter-spacing: 3px; margin-bottom: 10px; position: relative; font-weight: 700; }
+.result-size { font-size: 16px; color: #f0ece4; font-weight: 500; margin-bottom: 12px; position: relative; }
+.result-price { font-size: 48px; font-weight: 800; color: #fff; margin: 8px 0; position: relative; letter-spacing: -1px; }
+.result-price .currency { font-size: 26px; font-weight: 700; color: var(--accent); }
+.result-details {
+  text-align: left; background: transparent;
+  border-radius: 10px; padding: 18px; margin: 20px 0 16px;
+  font-size: 13px; color: var(--text-secondary); line-height: 1.9;
+  position: relative;
+  border: 1px solid var(--border);
+}
+.result-details strong { color: var(--text); display: block; margin-bottom: 10px; font-size: 14px; }
+.result-details .row { display: flex; padding: 4px 0; }
+.result-details .row span { color: var(--text-secondary); font-size: 14px; }
+.result-note { font-size: 12px; color: var(--text-secondary); margin-top: 8px; position: relative; }
+
+.cta-btn {
+  display: block; width: 100%; padding: 16px;
+  background: transparent;
+  color: var(--accent); border-radius: 16px; text-decoration: none;
+  font-size: 15px; font-weight: 600; margin-top: 16px;
+  text-align: center; position: relative;
+  border: 1px solid rgba(163, 133, 96, 0.4);
+  transition: all 0.2s ease;
+  letter-spacing: 0.5px;
+}
+.cta-btn:hover { 
+  background: linear-gradient(135deg, rgba(163, 133, 96, 0.1), rgba(57, 5, 23, 0.1)); 
+  border-color: var(--accent);
+  box-shadow: 0 0 24px rgba(163, 133, 96, 0.2);
+}
+
+.cta-row { display: flex; gap: 10px; margin-top: 16px; }
+.cta-row .cta-btn { flex: 1; margin-top: 0; }
+.cta-wa {
+  background: linear-gradient(135deg, #25D366, #128C7E) !important;
+  border-color: #25D366 !important;
+  color: #fff !important;
+}
+.cta-wa:hover {
+  background: linear-gradient(135deg, #128C7E, #0d6b5e) !important;
+  border-color: #128C7E !important;
+  box-shadow: 0 0 24px rgba(37, 211, 102, 0.35) !important;
+}
+.cta-max {
+  background: linear-gradient(135deg, #390517, #5a0a20) !important;
+  border-color: #390517 !important;
+  color: #f0ece4 !important;
+}
+.cta-max:hover {
+  background: linear-gradient(135deg, #4a1520, #6b1a30) !important;
+  border-color: #A38560 !important;
+  box-shadow: 0 0 24px rgba(163, 133, 96, 0.35) !important;
+}
+
+.wa-hint {
+  text-align: center;
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-top: 8px;
+  opacity: 0.7;
+}
+
+.hidden { display: none !important; }
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: #1a2e28; border-radius: 3px; }
+
+@media (max-width: 380px) {
+  .opt-grid { grid-template-columns: 1fr 1fr; }
+  .opt-grid-3 { grid-template-columns: 1fr 1fr; }
+  .shape-grid { grid-template-columns: 1fr 1fr; }
+  .result-price { font-size: 36px; }
+  .catalog-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (min-width: 520px) {
+  header h1 { font-size: 30px; }
+  .result-price { font-size: 48px; }
+}
+</style>
+<base target="_blank">
+<base target="_blank">
+</head>
+<body>
+<div class="wrap">
+
+  <!-- Навигация -->
+  <div class="nav">
+    <button class="nav-btn active" onclick="showSection('catalog')" id="nav-catalog">Каталог</button>
+    <button class="nav-btn" onclick="showSection('calc')" id="nav-calc">Калькулятор</button>
+  </div>
+
+  <!-- ====== СЕКЦИЯ КАТАЛОГ ====== -->
+  <div class="section active" id="section-catalog">
+    <header>
+      <h1>Зеркала под заказ</h1>
+      <p class="subtitle">Ставрополь и Ставропольский край</p>
+      <p class="tagline">✦ Зеркало, которое слушается вас</p>
+    </header>
+
+    <!-- Герой -->
+    <div class="hero">
+      <h2>Соберите идеальное зеркало</h2>
+      <p>Любые размеры от 40 см до 3,2 м. LED-подсветка, фацет, бронеплёнка. Срок — от 2 дней.</p>
+      <button class="hero-btn" onclick="showSection('calc')">Рассчитать стоимость →</button>
+    </div>
+
+    <!-- Бейджи -->
+    <div class="badge-row">
+      <span class="badge">🚚 Доставка по Ставрополю</span>
+      <span class="badge">📐 Замер бесплатно</span>
+      <span class="badge">🔧 Установка под ключ</span>
+      <span class="badge">⚡ От 2 дней</span>
+    </div>
+
+    <!-- Популярные размеры -->
+    <div class="section-title">Популярные размеры</div>
+    <div class="size-grid">
+      <div class="size-card" onclick="goToCalc('rect',80,60,true)">
+        <div class="dim">80 × 60 см</div>
+        <div class="price">5 750 ₽</div>
+        <div class="desc">Для ванной</div>
+      </div>
+      <div class="size-card" onclick="goToCalc('rect',180,80,true)">
+        <div class="dim">180 × 80 см</div>
+        <div class="price">10 990 ₽</div>
+        <div class="desc">Полный рост</div>
+      </div>
+      <div class="size-card" onclick="goToCalc('circle',90,90,true)">
+        <div class="dim">Ø 90 см</div>
+        <div class="price">7 106 ₽</div>
+        <div class="desc">Круглое</div>
+      </div>
+      <div class="size-card" onclick="goToCalc('rect',250,100,true)">
+        <div class="dim">250 × 100 см</div>
+        <div class="price">18 252 ₽</div>
+        <div class="desc">Большое</div>
+      </div>
+      <div class="size-card" onclick="goToCalc('oval',180,80,true)">
+        <div class="dim">180 × 80 см овал</div>
+        <div class="price">12 532 ₽</div>
+        <div class="desc">Овальное</div>
+      </div>
+      <div class="size-card" onclick="goToCalc('semicircle',180,80,true)">
+        <div class="dim">180 × 80 см D</div>
+        <div class="price">10 970 ₽</div>
+        <div class="desc">Полукруг</div>
+      </div>
+    </div>
+
+    <!-- Каталог форм -->
+    <div class="section-title">Формы зеркал — с подсветкой</div>
+    <div class="catalog-grid">
+      <!-- Прямоугольник с подсветкой -->
+      <div class="product-card" onclick="goToCalc('rect',180,80,true)">
+        <div class="product-img" style="padding:0;position:relative;">
+          <img src="https://kimi-web-img.moonshot.cn/img/content.nebo.by/7baafdef83e9b3efa9d744d425262b18f736c44d.webp" alt="Прямоугольное зеркало с парящей подсветкой" style="width:100%;height:100%;object-fit:cover;border-radius:18px 18px 0 0;">
+          <div style="position:absolute;top:8px;right:8px;background:rgba(163,133,96,0.9);color:#fff;font-size:10px;font-weight:700;padding:4px 10px;border-radius:20px;text-transform:uppercase;letter-spacing:1px;">💡 С подсветкой</div>
+        </div>
+        <div class="product-info">
+          <div class="product-name">Прямоугольник</div>
+          <div class="product-price">180 × 80 см</div>
+          <div class="product-price" style="color:var(--accent);font-weight:700;">10 990 ₽</div>
+          <span class="product-tag">Классика</span>
+        </div>
+      </div>
+      <!-- Круг с подсветкой -->
+      <div class="product-card" onclick="goToCalc('circle',90,90,true)">
+        <div class="product-img" style="padding:0;position:relative;">
+          <img src="https://kimi-web-img.moonshot.cn/img/зеркаласподсветкой.рф/6de2fe7b2bd427056156706d2a878890ecf3ccb9.jpg" alt="Круглое зеркало с парящей подсветкой" style="width:100%;height:100%;object-fit:cover;border-radius:18px 18px 0 0;">
+          <div style="position:absolute;top:8px;right:8px;background:rgba(163,133,96,0.9);color:#fff;font-size:10px;font-weight:700;padding:4px 10px;border-radius:20px;text-transform:uppercase;letter-spacing:1px;">💡 С подсветкой</div>
+        </div>
+        <div class="product-info">
+          <div class="product-name">Круг</div>
+          <div class="product-price">Ø 90 см</div>
+          <div class="product-price" style="color:var(--accent);font-weight:700;">7 106 ₽</div>
+          <span class="product-tag">Современно</span>
+        </div>
+      </div>
+      <!-- Овал с подсветкой -->
+      <div class="product-card" onclick="goToCalc('oval',180,80,true)">
+        <div class="product-img" style="padding:0;position:relative;">
+          <img src="https://kimi-web-img.moonshot.cn/img/зеркаласподсветкой.рф/8cd276c58c2ddbb20e9f7bd1968044890c2a679c.jpg" alt="Овальное зеркало с парящей подсветкой" style="width:100%;height:100%;object-fit:cover;border-radius:18px 18px 0 0;">
+          <div style="position:absolute;top:8px;right:8px;background:rgba(163,133,96,0.9);color:#fff;font-size:10px;font-weight:700;padding:4px 10px;border-radius:20px;text-transform:uppercase;letter-spacing:1px;">💡 С подсветкой</div>
+        </div>
+        <div class="product-info">
+          <div class="product-name">Овал</div>
+          <div class="product-price">180 × 80 см</div>
+          <div class="product-price" style="color:var(--accent);font-weight:700;">12 532 ₽</div>
+          <span class="product-tag">Элегантно</span>
+        </div>
+      </div>
+      <!-- Полукруг с подсветкой -->
+      <div class="product-card" onclick="goToCalc('semicircle',180,80,true)">
+        <div class="product-img" style="padding:0;position:relative;">
+          <img src="https://kimi-web-img.moonshot.cn/img/avatars.mds.yandex.net/2e7ea78eca861b28dc554633c9faed085cd5b8a0" alt="Полукруглое зеркало с парящей подсветкой" style="width:100%;height:100%;object-fit:cover;border-radius:18px 18px 0 0;">
+          <div style="position:absolute;top:8px;right:8px;background:rgba(163,133,96,0.9);color:#fff;font-size:10px;font-weight:700;padding:4px 10px;border-radius:20px;text-transform:uppercase;letter-spacing:1px;">💡 С подсветкой</div>
+        </div>
+        <div class="product-info">
+          <div class="product-name">Полукруг</div>
+          <div class="product-price">180 × 80 см</div>
+          <div class="product-price" style="color:var(--accent);font-weight:700;">10 970 ₽</div>
+          <span class="product-tag">Уникально</span>
+        </div>
+      </div>
+      <!-- Из двух частей с подсветкой -->
+      <div class="product-card" onclick="goToCalc('double',160,80,true)">
+        <div class="product-img" style="padding:0;position:relative;">
+          <img src="https://kimi-web-img.moonshot.cn/img/content.nebo.by/fb9556d31d7e7679cdaed30c39b67e6f6c62b014.webp" alt="Зеркало из двух частей с парящей подсветкой" style="width:100%;height:100%;object-fit:cover;border-radius:18px 18px 0 0;">
+          <div style="position:absolute;top:8px;right:8px;background:rgba(163,133,96,0.9);color:#fff;font-size:10px;font-weight:700;padding:4px 10px;border-radius:20px;text-transform:uppercase;letter-spacing:1px;">💡 С подсветкой</div>
+        </div>
+        <div class="product-info">
+          <div class="product-name">Из двух частей</div>
+          <div class="product-price">160 × 80 см</div>
+          <div class="product-price" style="color:var(--accent);font-weight:700;">15 276 ₽</div>
+          <span class="product-tag">Дизайн</span>
+        </div>
+      </div>
+      <!-- Полукруг из 2-х с подсветкой -->
+      <div class="product-card" onclick="goToCalc('semidouble',160,80,true)">
+        <div class="product-img" style="padding:0;position:relative;">
+          <img src="https://kimi-web-img.moonshot.cn/img/content.nebo.by/dc7ba9f840f2b4d19b6a5dbbc61b47d052eef301.webp" alt="Полукруг из двух частей с подсветкой" style="width:100%;height:100%;object-fit:cover;border-radius:18px 18px 0 0;">
+          <div style="position:absolute;top:8px;right:8px;background:rgba(163,133,96,0.9);color:#fff;font-size:10px;font-weight:700;padding:4px 10px;border-radius:20px;text-transform:uppercase;letter-spacing:1px;">💡 С подсветкой</div>
+        </div>
+        <div class="product-info">
+          <div class="product-name">Полукруг из 2-х</div>
+          <div class="product-price">160 × 80 см</div>
+          <div class="product-price" style="color:var(--accent);font-weight:700;">15 276 ₽</div>
+          <span class="product-tag">Эксклюзив</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-title">Формы зеркал — без подсветки</div>
+    <div class="catalog-grid">
+      <!-- Прямоугольник без подсветки -->
+      <div class="product-card" onclick="goToCalc('rect',180,80,false)">
+        <div class="product-img" style="padding:0;position:relative;">
+          <img src="https://kimi-web-img.moonshot.cn/img/j-mirror.com.ua/cab44070abafab2158d1309e2adc9bce71789a3d.jpg" alt="Прямоугольное зеркало без подсветки" style="width:100%;height:100%;object-fit:cover;border-radius:18px 18px 0 0;">
+          <div style="position:absolute;top:8px;right:8px;background:rgba(80,80,80,0.85);color:#fff;font-size:10px;font-weight:700;padding:4px 10px;border-radius:20px;text-transform:uppercase;letter-spacing:1px;">Без подсветки</div>
+        </div>
+        <div class="product-info">
+          <div class="product-name">Прямоугольник</div>
+          <div class="product-price">180 × 80 см</div>
+          <div class="product-price" style="color:var(--accent);font-weight:700;">7 379 ₽</div>
+          <span class="product-tag">Классика</span>
+        </div>
+      </div>
+      <!-- Круг без подсветки -->
+      <div class="product-card" onclick="goToCalc('circle',90,90,false)">
+        <div class="product-img" style="padding:0;position:relative;">
+          <img src="https://kimi-web-img.moonshot.cn/img/content1.rozetka.com.ua/24d8fbdacba5becec140704d6b26451b8ddf8237.jpg" alt="Круглое зеркало без подсветки" style="width:100%;height:100%;object-fit:cover;border-radius:18px 18px 0 0;">
+          <div style="position:absolute;top:8px;right:8px;background:rgba(80,80,80,0.85);color:#fff;font-size:10px;font-weight:700;padding:4px 10px;border-radius:20px;text-transform:uppercase;letter-spacing:1px;">Без подсветки</div>
+        </div>
+        <div class="product-info">
+          <div class="product-name">Круг</div>
+          <div class="product-price">Ø 90 см</div>
+          <div class="product-price" style="color:var(--accent);font-weight:700;">3 460 ₽</div>
+          <span class="product-tag">Современно</span>
+        </div>
+      </div>
+      <!-- Овал без подсветки -->
+      <div class="product-card" onclick="goToCalc('oval',180,80,false)">
+        <div class="product-img" style="padding:0;position:relative;">
+          <img src="https://kimi-web-img.moonshot.cn/img/rosestar.ru/893c496617366cbfbc58d8e8ad139cccb4c9d427.jpg" alt="Овальное зеркало без подсветки" style="width:100%;height:100%;object-fit:cover;border-radius:18px 18px 0 0;">
+          <div style="position:absolute;top:8px;right:8px;background:rgba(80,80,80,0.85);color:#fff;font-size:10px;font-weight:700;padding:4px 10px;border-radius:20px;text-transform:uppercase;letter-spacing:1px;">Без подсветки</div>
+        </div>
+        <div class="product-info">
+          <div class="product-name">Овал</div>
+          <div class="product-price">180 × 80 см</div>
+          <div class="product-price" style="color:var(--accent);font-weight:700;">7 379 ₽</div>
+          <span class="product-tag">Элегантно</span>
+        </div>
+      </div>
+      <!-- Полукруг без подсветки -->
+      <div class="product-card" onclick="goToCalc('semicircle',180,80,false)">
+        <div class="product-img" style="padding:0;position:relative;">
+          <img src="https://kimi-web-img.moonshot.cn/img/content.nebo.by/cae99b53d7c0721d2c235268254005bda96bab7d.webp" alt="Полукруглое зеркало без подсветки" style="width:100%;height:100%;object-fit:cover;border-radius:18px 18px 0 0;">
+          <div style="position:absolute;top:8px;right:8px;background:rgba(80,80,80,0.85);color:#fff;font-size:10px;font-weight:700;padding:4px 10px;border-radius:20px;text-transform:uppercase;letter-spacing:1px;">Без подсветки</div>
+        </div>
+        <div class="product-info">
+          <div class="product-name">Полукруг</div>
+          <div class="product-price">180 × 80 см</div>
+          <div class="product-price" style="color:var(--accent);font-weight:700;">6 533 ₽</div>
+          <span class="product-tag">Уникально</span>
+        </div>
+      </div>
+      <!-- Из двух частей без подсветки -->
+      <div class="product-card" onclick="goToCalc('double',160,80,false)">
+        <div class="product-img" style="padding:0;position:relative;">
+          <img src="https://kimi-web-img.moonshot.cn/img/avatars.mds.yandex.net/1e1af29b525f62f206b6485d9d5868a4e172d387" alt="Зеркало из двух частей без подсветки" style="width:100%;height:100%;object-fit:cover;border-radius:18px 18px 0 0;">
+          <div style="position:absolute;top:8px;right:8px;background:rgba(80,80,80,0.85);color:#fff;font-size:10px;font-weight:700;padding:4px 10px;border-radius:20px;text-transform:uppercase;letter-spacing:1px;">Без подсветки</div>
+        </div>
+        <div class="product-info">
+          <div class="product-name">Из двух частей</div>
+          <div class="product-price">160 × 80 см</div>
+          <div class="product-price" style="color:var(--accent);font-weight:700;">10 196 ₽</div>
+          <span class="product-tag">Дизайн</span>
+        </div>
+      </div>
+      <!-- Полукруг из 2-х без подсветки -->
+      <div class="product-card" onclick="goToCalc('semidouble',160,80,false)">
+        <div class="product-img" style="padding:0;position:relative;">
+          <img src="https://kimi-web-img.moonshot.cn/img/rosestar.ru/8a061a23d52ed417b31085fecb54d75bad147912.jpg" alt="Полукруг из двух частей без подсветки" style="width:100%;height:100%;object-fit:cover;border-radius:18px 18px 0 0;">
+          <div style="position:absolute;top:8px;right:8px;background:rgba(80,80,80,0.85);color:#fff;font-size:10px;font-weight:700;padding:4px 10px;border-radius:20px;text-transform:uppercase;letter-spacing:1px;">Без подсветки</div>
+        </div>
+        <div class="product-info">
+          <div class="product-name">Полукруг из 2-х</div>
+          <div class="product-price">160 × 80 см</div>
+          <div class="product-price" style="color:var(--accent);font-weight:700;">10 196 ₽</div>
+          <span class="product-tag">Эксклюзив</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Примеры разных размеров -->
+    <div class="section-title">Примеры размеров — с подсветкой</div>
+    <div class="catalog-grid">
+      <div class="product-card" onclick="goToCalc('rect',80,60,true)">
+        <div class="product-img" style="padding:0;position:relative;">
+          <img src="https://kimi-web-img.moonshot.cn/img/basket-11.wbbasket.ru/a5818f12d92efb7b88a826a076d9dde61e3be910.webp" alt="Зеркало 80×60 с подсветкой" style="width:100%;height:100%;object-fit:cover;border-radius:18px 18px 0 0;">
+          <div style="position:absolute;top:8px;right:8px;background:rgba(163,133,96,0.9);color:#fff;font-size:10px;font-weight:700;padding:4px 10px;border-radius:20px;text-transform:uppercase;letter-spacing:1px;">💡 С подсветкой</div>
+        </div>
+        <div class="product-info">
+          <div class="product-name">Для ванной</div>
+          <div class="product-price">80 × 60 см</div>
+          <div class="product-price" style="color:var(--accent);font-weight:700;">5 750 ₽</div>
+          <span class="product-tag">Компактное</span>
+        </div>
+      </div>
+      <div class="product-card" onclick="goToCalc('rect',180,80,true)">
+        <div class="product-img" style="padding:0;position:relative;">
+          <img src="https://kimi-web-img.moonshot.cn/img/images.prom.ua/86ed306a71c55a96be96b598025e61104ae0df89.jpg" alt="Зеркало 180×80 с подсветкой полный рост" style="width:100%;height:100%;object-fit:cover;border-radius:18px 18px 0 0;">
+          <div style="position:absolute;top:8px;right:8px;background:rgba(163,133,96,0.9);color:#fff;font-size:10px;font-weight:700;padding:4px 10px;border-radius:20px;text-transform:uppercase;letter-spacing:1px;">💡 С подсветкой</div>
+        </div>
+        <div class="product-info">
+          <div class="product-name">Полный рост</div>
+          <div class="product-price">180 × 80 см</div>
+          <div class="product-price" style="color:var(--accent);font-weight:700;">10 990 ₽</div>
+          <span class="product-tag">Популярное</span>
+        </div>
+      </div>
+      <div class="product-card" onclick="goToCalc('rect',250,100,true)">
+        <div class="product-img" style="padding:0;position:relative;">
+          <img src="https://kimi-web-img.moonshot.cn/img/content.nebo.by/96482841e290e43d16e01c9bbb2e2be2a85b7cb7.jpg" alt="Зеркало 250×100 с подсветкой большое" style="width:100%;height:100%;object-fit:cover;border-radius:18px 18px 0 0;">
+          <div style="position:absolute;top:8px;right:8px;background:rgba(163,133,96,0.9);color:#fff;font-size:10px;font-weight:700;padding:4px 10px;border-radius:20px;text-transform:uppercase;letter-spacing:1px;">💡 С подсветкой</div>
+        </div>
+        <div class="product-info">
+          <div class="product-name">Большое</div>
+          <div class="product-price">250 × 100 см</div>
+          <div class="product-price" style="color:var(--accent);font-weight:700;">18 252 ₽</div>
+          <span class="product-tag">В прихожую</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-title">Примеры размеров — без подсветки</div>
+    <div class="catalog-grid">
+      <div class="product-card" onclick="goToCalc('rect',80,60,false)">
+        <div class="product-img" style="padding:0;position:relative;">
+          <img src="https://kimi-web-img.moonshot.cn/img/ir.ozone.ru/1c07e8cf3d43bdfca4b01413d4db0fb9cd223b81.jpg" alt="Зеркало 80×60 без подсветки" style="width:100%;height:100%;object-fit:cover;border-radius:18px 18px 0 0;">
+          <div style="position:absolute;top:8px;right:8px;background:rgba(80,80,80,0.85);color:#fff;font-size:10px;font-weight:700;padding:4px 10px;border-radius:20px;text-transform:uppercase;letter-spacing:1px;">Без подсветки</div>
+        </div>
+        <div class="product-info">
+          <div class="product-name">Для ванной</div>
+          <div class="product-price">80 × 60 см</div>
+          <div class="product-price" style="color:var(--accent);font-weight:700;">2 861 ₽</div>
+          <span class="product-tag">Компактное</span>
+        </div>
+      </div>
+      <div class="product-card" onclick="goToCalc('rect',180,80,false)">
+        <div class="product-img" style="padding:0;position:relative;">
+          <img src="https://kimi-web-img.moonshot.cn/img/content1.rozetka.com.ua/c5e513e32c968b3ee2a2642f2a27a98e66e64367.jpg" alt="Зеркало 180×80 без подсветки полный рост" style="width:100%;height:100%;object-fit:cover;border-radius:18px 18px 0 0;">
+          <div style="position:absolute;top:8px;right:8px;background:rgba(80,80,80,0.85);color:#fff;font-size:10px;font-weight:700;padding:4px 10px;border-radius:20px;text-transform:uppercase;letter-spacing:1px;">Без подсветки</div>
+        </div>
+        <div class="product-info">
+          <div class="product-name">Полный рост</div>
+          <div class="product-price">180 × 80 см</div>
+          <div class="product-price" style="color:var(--accent);font-weight:700;">7 379 ₽</div>
+          <span class="product-tag">Популярное</span>
+        </div>
+      </div>
+      <div class="product-card" onclick="goToCalc('rect',250,100,false)">
+        <div class="product-img" style="padding:0;position:relative;">
+          <img src="https://kimi-web-img.moonshot.cn/img/avatars.mds.yandex.net/efde74738790397cc1d69c0d4a657f495a0bbb8f" alt="Зеркало 250×100 без подсветки большое" style="width:100%;height:100%;object-fit:cover;border-radius:18px 18px 0 0;">
+          <div style="position:absolute;top:8px;right:8px;background:rgba(80,80,80,0.85);color:#fff;font-size:10px;font-weight:700;padding:4px 10px;border-radius:20px;text-transform:uppercase;letter-spacing:1px;">Без подсветки</div>
+        </div>
+        <div class="product-info">
+          <div class="product-name">Большое</div>
+          <div class="product-price">250 × 100 см</div>
+          <div class="product-price" style="color:var(--accent);font-weight:700;">12 548 ₽</div>
+          <span class="product-tag">В прихожую</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Преимущества -->
+    <div class="section-title">Почему мы</div>
+    <div class="benefits">
+      <div class="benefit-card">
+        <div class="benefit-icon">🪞</div>
+        <div class="benefit-title">Любые размеры</div>
+        <div class="benefit-desc">От 40 см до 3,2 м. Любая форма под заказ.</div>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon">💡</div>
+        <div class="benefit-title">LED-подсветка</div>
+        <div class="benefit-desc">Взмах, сенсор, пульт, Wi-Fi. 3 цвета.</div>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon">🛡️</div>
+        <div class="benefit-title">Бронеплёнка</div>
+        <div class="benefit-desc">Защита от осколков при разбитии.</div>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon">🔥</div>
+        <div class="benefit-title">Подогрев</div>
+        <div class="benefit-desc">Не запотевает после душа.</div>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon">📐</div>
+        <div class="benefit-title">Замер бесплатно</div>
+        <div class="benefit-desc">Приедем, замерим, рассчитаем.</div>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon">🔧</div>
+        <div class="benefit-title">Установка</div>
+        <div class="benefit-desc">Монтаж на стену с выравниванием.</div>
+      </div>
+    </div>
+
+    <!-- Отзывы -->
+    <div class="section-title">Отзывы клиентов</div>
+    <div class="review-card">
+      <div class="review-header">
+        <div class="review-avatar">А</div>
+        <div>
+          <div class="review-name">Анна</div>
+          <div class="review-stars">★★★★★</div>
+        </div>
+      </div>
+      <div class="review-text">Заказала зеркало 80×180 с подсветкой и подогревом. Качество отличное, подсветка яркая, установили быстро. Рекомендую!</div>
+      <div class="review-product">Прямоугольник 80×180 см, LED, подогрев</div>
+    </div>
+    <div class="review-card">
+      <div class="review-header">
+        <div class="review-avatar">М</div>
+        <div>
+          <div class="review-name">Михаил</div>
+          <div class="review-stars">★★★★★</div>
+        </div>
+      </div>
+      <div class="review-text">Круглое зеркало Ø90 с сенсором — просто огонь! Выглядит дорого, управление удобное. Доставили в срок.</div>
+      <div class="review-product">Круг Ø90 см, сенсор, тёплый свет</div>
+    </div>
+    <div class="review-card">
+      <div class="review-header">
+        <div class="review-avatar">Е</div>
+        <div>
+          <div class="review-name">Елена</div>
+          <div class="review-stars">★★★★★</div>
+        </div>
+      </div>
+      <div class="review-text">Заказали зеркало из двух частей для прихожей. Получилось стильно и необычно. Спасибо за идею и качество!</div>
+      <div class="review-product">Из двух частей 80×160+60 см, LED</div>
+    </div>
+
+    <!-- CTA -->
+    <div class="cta-block">
+      <h3>Готовы заказать?</h3>
+      <p>Рассчитайте стоимость за 30 секунд или напишите нам</p>
+      <div class="cta-row-flex">
+        <button class="cta-btn-small cta-btn-calc" onclick="showSection('calc')">Калькулятор</button>
+        <a href="https://wa.me/message/IY4WGJCN2M3UI1" class="cta-btn-small cta-btn-wa" target="_blank">WhatsApp</a>
+      </div>
+    </div>
+
+    <!-- Ссылка на Авито -->
+    <div style="text-align:center;margin:20px 0;">
+      <a href="https://www.avito.ru/stavropol/mebel_i_interer/zerkalo_led_podsvetka_sensor_pult_vzmah_7687240760" target="_blank" style="display:inline-block;font-size:13px;color:#A38560;text-decoration:none;border:1px solid rgba(163,133,96,0.3);padding:10px 20px;border-radius:20px;transition:all 0.2s;">
+        📢 Наше объявление на Авито
+      </a>
+    </div>
+  </div>
+
+  <!-- ====== СЕКЦИЯ КАЛЬКУЛЯТОР ====== -->
+  <div class="section" id="section-calc">
+    <header>
+      <h1>Зеркала под заказ</h1>
+      <p class="subtitle">Соберите своё идеальное зеркало за 30 секунд</p>
+      <a href="https://www.avito.ru/stavropol/mebel_i_interer/zerkalo_led_podsvetka_sensor_pult_vzmah_7687240760?utm_campaign=native&utm_medium=item_page_android&utm_source=soc_sharing_seller" target="_blank" style="display:inline-block;margin-top:10px;font-size:12px;color:#A38560;text-decoration:none;border:1px solid rgba(163,133,96,0.3);padding:6px 14px;border-radius:20px;transition:all 0.2s;">
+        📢 Наше объявление на Авито
+      </a>
+    </header>
+
+    <div class="preview-box">
+      <div class="mirror-wrap has-light warm" id="mirrorWrap">
+        <svg class="mirror-svg" id="mirrorSvg" viewBox="0 0 170 240" preserveAspectRatio="xMidYMid meet">
+          <defs>
+            <linearGradient id="glassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#1a2e28;stop-opacity:1" />
+              <stop offset="30%" style="stop-color:#0f1f1a;stop-opacity:1" />
+              <stop offset="60%" style="stop-color:#0a1814;stop-opacity:1" />
+              <stop offset="100%" style="stop-color:#12211d;stop-opacity:1" />
+            </linearGradient>
+            <linearGradient id="windowGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" style="stop-color:#3a5a50;stop-opacity:0.35" />
+              <stop offset="40%" style="stop-color:#2a4a40;stop-opacity:0.15" />
+              <stop offset="100%" style="stop-color:#1a3a30;stop-opacity:0" />
+            </linearGradient>
+            <linearGradient id="glareGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#fff;stop-opacity:0.0" />
+              <stop offset="45%" style="stop-color:#fff;stop-opacity:0.0" />
+              <stop offset="50%" style="stop-color:#fff;stop-opacity:0.12" />
+              <stop offset="55%" style="stop-color:#fff;stop-opacity:0.0" />
+              <stop offset="100%" style="stop-color:#fff;stop-opacity:0.0" />
+            </linearGradient>
+            <radialGradient id="cornerGlow" cx="80%" cy="20%" r="60%">
+              <stop offset="0%" style="stop-color:#fff;stop-opacity:0.08" />
+              <stop offset="100%" style="stop-color:#fff;stop-opacity:0" />
+            </radialGradient>
+            <filter id="ledGlow" x="-50%" y="-50%" width="200%" height="200%">
+              <feGaussianBlur stdDeviation="8" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+            <linearGradient id="bevelGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#5a7a6e;stop-opacity:0.6" />
+              <stop offset="50%" style="stop-color:#3a5a4e;stop-opacity:0.3" />
+              <stop offset="100%" style="stop-color:#1a3a2e;stop-opacity:0.6" />
+            </linearGradient>
+            <linearGradient id="floorGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" style="stop-color:#1a3028;stop-opacity:0.6" />
+              <stop offset="100%" style="stop-color:#0b120f;stop-opacity:0" />
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+      <div class="dim-labels" id="dimLabels">
+        <span id="lblH">180 см</span>
+        <span id="lblW">80 см</span>
+      </div>
+    </div>
+
+    <div class="card calc-card">
+      <div class="card-title">Форма</div>
+      <div class="shape-grid">
+        <div class="shape-card active" onclick="pickShape('rect',this)" id="shape-rect">
+          <div class="shape-icon">
+            <svg viewBox="0 0 40 40"><rect x="6" y="8" width="28" height="24" rx="4" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          Прямоугольник
+        </div>
+        <div class="shape-card" onclick="pickShape('circle',this)" id="shape-circle">
+          <div class="shape-icon">
+            <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="14" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          Круг
+        </div>
+        <div class="shape-card" onclick="pickShape('oval',this)" id="shape-oval">
+          <div class="shape-icon">
+            <svg viewBox="0 0 40 40"><ellipse cx="20" cy="20" rx="11" ry="16" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          Овал
+        </div>
+        <div class="shape-card" onclick="pickShape('semicircle',this)" id="shape-semicircle">
+          <div class="shape-icon">
+            <svg viewBox="0 0 40 40">
+              <line x1="30" y1="8" x2="30" y2="32" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <line x1="18" y1="8" x2="30" y2="8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <line x1="18" y1="32" x2="30" y2="32" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M 18 8 A 12 12 0 0 0 18 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          Полукруг
+        </div>
+        <div class="shape-card" onclick="pickShape('double',this)" id="shape-double">
+          <div class="shape-icon">
+            <svg viewBox="0 0 40 40">
+              <rect x="10" y="4" width="20" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2"/>
+              <rect x="10" y="22" width="20" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2"/>
+              <line x1="20" y1="18" x2="20" y2="22" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2,2"/>
+            </svg>
+          </div>
+          Из двух частей
+        </div>
+        <div class="shape-card" onclick="pickShape('semidouble',this)" id="shape-semidouble">
+          <div class="shape-icon" style="display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:600;color:var(--text-secondary);">
+            D
+          </div>
+          Полукруг из двух частей
+        </div>
+      </div>
+    </div>
+
+    <div class="card calc-card">
+      <div class="card-title">Размеры</div>
+      <div class="size-row">
+        <div class="size-field" id="fieldH">
+          <label id="labelH">Высота <span class="unit">см</span></label>
+          <div class="input-box">
+            <button class="input-btn" onclick="adj('h', -10)">−</button>
+            <input type="number" id="h" value="180" oninput="onSizeInput()">
+            <button class="input-btn" onclick="adj('h', 10)">+</button>
+          </div>
+        </div>
+        <div class="size-field" id="fieldW">
+          <label id="labelW">Ширина <span class="unit">см</span></label>
+          <div class="input-box">
+            <button class="input-btn" onclick="adj('w', -10)">−</button>
+            <input type="number" id="w" value="80" oninput="onSizeInput()">
+            <button class="input-btn" onclick="adj('w', 10)">+</button>
+          </div>
+        </div>
+      </div>
+      <div class="size-row" id="doubleSizeRow" style="margin-top:12px;display:none;">
+        <div class="size-field" id="fieldH2">
+          <label id="labelH2">Высота нижней <span class="unit">см</span></label>
+          <div class="input-box">
+            <button class="input-btn" onclick="adj('h2', -10)">−</button>
+            <input type="number" id="h2" value="60" oninput="onSizeInput()">
+            <button class="input-btn" onclick="adj('h2', 10)">+</button>
+          </div>
+        </div>
+        <div class="size-field" id="fieldW2" style="visibility:hidden;">
+          <label id="labelW2">Ширина нижней <span class="unit">см</span></label>
+          <div class="input-box">
+            <input type="number" id="w2" value="80" readonly style="opacity:0.5;">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card calc-card">
+      <div class="card-title">Подсветка</div>
+      <div class="toggle-row">
+        <div class="toggle-btn active" onclick="setLight(true, this)" id="btnLightYes">
+          С подсветкой
+        </div>
+        <div class="toggle-btn" onclick="setLight(false, this)" id="btnLightNo">
+          Без подсветки
+        </div>
+      </div>
+    </div>
+
+    <div class="card calc-card" id="lightOpts">
+      <div class="card-title">Управление</div>
+      <div class="opt-grid">
+        <div class="opt-card active" onclick="pick('ctrl','wave',this)" data-val="wave" id="ctrl-wave">
+          Взмах
+          <span class="tag">рукой</span>
+        </div>
+        <div class="opt-card" onclick="pick('ctrl','touch',this)" data-val="touch" id="ctrl-touch">
+          Сенсор
+          <span class="tag">на зеркале</span>
+        </div>
+        <div class="opt-card" onclick="pick('ctrl','remote',this)" data-val="remote" id="ctrl-remote">
+          Пульт
+          <span class="tag">ДУ</span>
+        </div>
+        <div class="opt-card" onclick="pick('ctrl','smart',this)" data-val="smart" id="ctrl-smart">
+          Умный дом
+          <span class="tag">Wi-Fi</span>
+        </div>
+      </div>
+
+      <div class="card-title" style="margin-top:20px">Цвет света</div>
+      <div class="opt-grid opt-grid-3">
+        <div class="opt-card active" onclick="pick('clr','warm',this)" data-val="warm" id="clr-warm">
+          <div class="color-dot dot-warm"></div>
+          Тёплый
+        </div>
+        <div class="opt-card" onclick="pick('clr','cold',this)" data-val="cold" id="clr-cold">
+          <div class="color-dot dot-cold"></div>
+          Холодный
+        </div>
+        <div class="opt-card" onclick="pick('clr','neutral',this)" data-val="neutral" id="clr-neutral">
+          <div class="color-dot dot-neutral"></div>
+          Нейтральный
+        </div>
+      </div>
+    </div>
+
+    <div class="card calc-card">
+      <div class="card-title">Кромка</div>
+      <div class="base-info" id="edgeInfo" style="font-size:13px;color:var(--text-secondary);margin-bottom:14px;padding:10px 12px;background:rgba(255,255,255,0.03);border-radius:10px;">
+        ✓ Обработка от пореза включена
+      </div>
+      <div style="font-size:12px;font-weight:600;color:var(--text-secondary);margin-bottom:10px;text-transform:uppercase;letter-spacing:1px;">Фацет</div>
+      <div class="opt-grid">
+        <div class="opt-card active" onclick="pick('facet','none',this)" data-val="none" data-facet="none" id="facet-none">
+          <div class="facet-line"></div>
+          Без фацета
+        </div>
+        <div class="opt-card" onclick="pick('facet','10',this)" data-val="10" data-facet="10" id="facet-10">
+          <div class="facet-line"></div>
+          10 мм
+          <span class="tag">180 ₽/м</span>
+        </div>
+        <div class="opt-card" onclick="pick('facet','20',this)" data-val="20" data-facet="20" id="facet-20">
+          <div class="facet-line"></div>
+          20 мм
+          <span class="tag">210 ₽/м</span>
+        </div>
+        <div class="opt-card" onclick="pick('facet','25',this)" data-val="25" data-facet="25" id="facet-25">
+          <div class="facet-line"></div>
+          25 мм
+          <span class="tag">260 ₽/м</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card calc-card">
+      <div class="card-title">Дополнительно</div>
+      <div class="check-card" onclick="toggleCheck(this,'film')" id="cardFilm">
+        <span style="font-size:20px;opacity:0.6">&#9632;</span>
+        <div class="info">
+          <div class="name">Бронеплёнка</div>
+          <div class="desc">Защита от осколков при разбитии</div>
+        </div>
+        <span class="price">50 ₽/м²</span>
+        <div class="check-circle"></div>
+      </div>
+      <div class="check-card" onclick="toggleCheck(this,'heat')" id="cardHeat">
+        <span style="font-size:20px;opacity:0.6">&#9632;</span>
+        <div class="info">
+          <div class="name">Подогрев (антипот)</div>
+          <div class="desc">Не запотевает после душа</div>
+        </div>
+        <span class="price">+2 000 ₽</span>
+        <div class="check-circle"></div>
+      </div>
+      <div class="check-card" onclick="toggleCheck(this,'install')" id="cardInstall">
+        <span style="font-size:20px;opacity:0.6">&#9632;</span>
+        <div class="info">
+          <div class="name">Установка зеркала</div>
+          <div class="desc">Монтаж на стену с выравниванием</div>
+        </div>
+        <span class="price" id="installPrice">от 1 500 ₽</span>
+        <div class="check-circle"></div>
+      </div>
+    </div>
+
+    <button class="calc-btn" onclick="calc()">Рассчитать стоимость</button>
+
+    <div class="result" id="res">
+      <div class="result-card">
+        <div class="result-label">Итоговая стоимость</div>
+        <div class="result-size" id="r-size"></div>
+        <div class="result-price" id="r-sum"></div>
+        <div class="result-details" id="r-inc"></div>
+        <div class="result-note" id="r-note"></div>
+        <div class="cta-row">
+          <a class="cta-btn cta-max" id="r-cta" href="#" target="_blank">MAX</a>
+          <a class="cta-btn cta-wa" id="r-wa" href="https://wa.me/message/IY4WGJCN2M3UI1" target="_blank">WhatsApp</a>
+        </div>
+        <a class="cta-btn" href="https://www.avito.ru/stavropol/mebel_i_interer/zerkalo_led_podsvetka_sensor_pult_vzmah_7687240760?utm_campaign=native&utm_medium=item_page_android&utm_source=soc_sharing_seller" target="_blank" style="margin-top:10px;border-color:rgba(163,133,96,0.4);color:#A38560;">
+          📢 Наше объявление на Авито
+        </a>
+        <div class="wa-hint">@mr.trugkov</div>
+      </div>
+    </div>
+
+    <div class="footer">Срок изготовления — от 2 дней до недели · Ставрополь</div>
+  </div>
+
+<script>
+// ===== НАВИГАЦИЯ =====
+function showSection(name) {
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('section-' + name).classList.add('active');
+  document.getElementById('nav-' + name).classList.add('active');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function goToCalc(shape, w, h, light) {
+  // Set values
+  state.shape = shape;
+  document.getElementById('w').value = w;
+  document.getElementById('h').value = h;
+  if (shape === 'circle') {
+    document.getElementById('h').value = w;
+  }
+
+  // Update shape UI
+  document.querySelectorAll('.shape-card').forEach(c => c.classList.remove('active'));
+  document.getElementById('shape-' + shape).classList.add('active');
+
+  // Update labels
+  const fieldH = document.getElementById('fieldH');
+  const labelW = document.getElementById('labelW');
+  const labelH = document.getElementById('labelH');
+  const inputH = document.getElementById('h');
+
+  inputH.disabled = false;
+  inputH.style.opacity = '1';
+
+  if (shape === 'circle') {
+    fieldH.classList.add('hidden');
+    labelW.innerHTML = 'Диаметр <span class="unit">см</span>';
+  } else if (shape === 'double' || shape === 'semidouble') {
+    fieldH.classList.remove('hidden');
+    labelW.innerHTML = 'Ширина <span class="unit">см</span>';
+    labelH.innerHTML = 'Высота верхней <span class="unit">см</span>';
+    document.getElementById('h2').value = 60;
+    document.getElementById('w2').value = w;
+  } else {
+    fieldH.classList.remove('hidden');
+    labelW.innerHTML = 'Ширина <span class="unit">см</span>';
+    labelH.innerHTML = 'Высота <span class="unit">см</span>';
+  }
+
+  // Light
+  setLight(light, light ? document.getElementById('btnLightYes') : document.getElementById('btnLightNo'));
+
+  // Switch section
+  showSection('calc');
+
+  // Update preview
+  onSizeInput();
+  updPreview();
+}
+
+// ===== КАЛЬКУЛЯТОР =====
+function roundUp500(n) { return Math.ceil(n / 500) * 500; }
+
+let state = {
+  shape: 'rect',
+  light: true,
+  ctrl: 'wave',
+  clr: 'warm',
+  facet: 'none',
+  film: false,
+  heat: false,
+  install: false
+};
+
+const SHAPE_NAMES = {
+  rect: 'Прямоугольник',
+  circle: 'Круг',
+  oval: 'Овал',
+  semicircle: 'Полукруг',
+  double: 'Из двух частей',
+  semidouble: 'Полукруг из двух частей'
+};
+
+const VB_W = 170, VB_H = 240, PAD = 10;
+const AVAIL_W = VB_W - PAD * 2;
+const AVAIL_H = VB_H - PAD * 2;
+
+function adj(id, delta) {
+  const el = document.getElementById(id);
+  let v = parseInt(el.value) || 0;
+  v = Math.max(40, v + delta);
+  if (id === 'w') v = Math.min(v, 3210);
+  if (id === 'h' || id === 'h2') v = Math.min(v, 2250);
+  el.value = v;
+  if (state.shape === 'circle') {
+    document.getElementById('h').value = v;
+  }
+  onSizeInput();
+}
+
+function onSizeInput() {
+  if (state.shape === 'circle') {
+    document.getElementById('h').value = document.getElementById('w').value;
+  }
+  if (state.shape === 'double' || state.shape === 'semidouble') {
+    const w = document.getElementById('w').value;
+    document.getElementById('w2').value = w;
+  }
+  const doubleRow = document.getElementById('doubleSizeRow');
+  if (doubleRow) {
+    doubleRow.style.display = (state.shape === 'double' || state.shape === 'semidouble') ? 'flex' : 'none';
+  }
+  updPreview();
+}
+
+function fitBox(aspect) {
+  let bw, bh;
+  if (aspect >= 1) {
+    bw = AVAIL_W;
+    bh = AVAIL_W / aspect;
+    if (bh > AVAIL_H) { bh = AVAIL_H; bw = AVAIL_H * aspect; }
+  } else {
+    bh = AVAIL_H;
+    bw = AVAIL_H * aspect;
+    if (bw > AVAIL_W) { bw = AVAIL_W; bh = AVAIL_W / aspect; }
+  }
+  return { w: bw, h: bh };
+}
+
+function updPreview() {
+  const w = parseFloat(document.getElementById('w').value) || 150;
+  const h = parseFloat(document.getElementById('h').value) || 70;
+
+  const lblW = document.getElementById('lblW');
+  const lblH = document.getElementById('lblH');
+
+  if (state.shape === 'circle') {
+    lblW.textContent = 'Ø ' + w + ' см';
+    lblH.textContent = '';
+  } else if (state.shape === 'double' || state.shape === 'semidouble') {
+    const h2 = parseFloat(document.getElementById('h2').value) || 60;
+    lblW.textContent = w + ' см';
+    lblH.textContent = h + ' + ' + h2 + ' см';
+  } else {
+    lblW.textContent = w + ' см';
+    lblH.textContent = h + ' см';
+  }
+
+  const wrap = document.getElementById('mirrorWrap');
+  const maxWrapW = 260, minWrapW = 100, maxWrapH = 320, minWrapH = 100;
+
+  let aspect;
+  if (state.shape === 'circle') {
+    aspect = 1;
+  } else {
+    aspect = w / h;
+  }
+
+  let newW, newH;
+  if (aspect >= 1) {
+    newW = Math.min(maxWrapW, Math.max(minWrapW, 200 * Math.min(aspect, 1.8)));
+    newH = Math.min(maxWrapH, Math.max(minWrapH, newW / aspect));
+  } else {
+    newH = Math.min(maxWrapH, Math.max(minWrapH, 200 * Math.min(1/aspect, 1.8)));
+    newW = Math.min(maxWrapW, Math.max(minWrapW, newH * aspect));
+  }
+
+  wrap.style.width = newW + 'px';
+  wrap.style.height = newH + 'px';
+
+  renderMirrorSvg();
+}
+
+function renderMirrorSvg() {
+  const svg = document.getElementById('mirrorSvg');
+  const w = parseFloat(document.getElementById('w').value) || 150;
+  const h = parseFloat(document.getElementById('h').value) || 70;
+  const shape = state.shape;
+  const hasLight = state.light;
+  const clr = state.clr;
+  const facet = state.facet;
+
+  const colors = { warm: '#ffb347', cold: '#4facfe', neutral: '#e0e0e0' };
+  const glowColor = colors[clr] || '#00d9a3';
+  const facetW = { none: 0, 10: 3, 20: 6, 25: 8 }[facet] || 0;
+
+  const cx = VB_W / 2;
+  let content = '';
+
+  if (shape === 'rect') {
+    const aspect = w / h;
+    const fit = fitBox(aspect);
+    const rw = fit.w, rh = fit.h;
+    const rx = 10 * (rw / 150);
+    const x = (VB_W - rw) / 2;
+    const y = (VB_H - rh) / 2;
+
+    content = `
+      <rect class="mirror-glow" x="${x-facetW}" y="${y-facetW}" width="${rw+facetW*2}" height="${rh+facetW*2}" rx="${rx+facetW}" fill="none" stroke="${glowColor}" stroke-width="${hasLight?6:0}" opacity="${hasLight?0.7:0}" filter="url(#ledGlow)" />
+      <rect class="mirror-frame" x="${x}" y="${y}" width="${rw}" height="${rh}" rx="${rx}" fill="none" stroke="url(#bevelGrad)" stroke-width="${facetW}" />
+      <rect class="mirror-body" x="${x}" y="${y}" width="${rw}" height="${rh}" rx="${rx}" fill="url(#glassGrad)" stroke="#2a3a4e" stroke-width="1" />
+      <rect x="${x+10}" y="${y+10}" width="${rw*0.3}" height="${rh*0.3}" rx="4" fill="url(#windowGrad)" opacity="0.6" />
+      <rect x="${x+rw*0.55}" y="${y+15}" width="${rw*0.25}" height="${rh*0.25}" rx="3" fill="url(#windowGrad)" opacity="0.4" />
+      <polygon points="${x},${y} ${x+rw},${y+rh} ${x+rw},${y+rh*0.7} ${x},${y}" fill="url(#glareGrad)" />
+      <rect x="${x}" y="${y}" width="${rw}" height="${rh}" rx="${rx}" fill="url(#cornerGlow)" />
+      <rect x="${x}" y="${y+rh*0.6}" width="${rw}" height="${rh*0.4}" rx="${rx}" fill="url(#floorGrad)" />
+    `;
+  } else if (shape === 'circle') {
+    const fit = fitBox(1);
+    const r = Math.min(fit.w, fit.h) / 2;
+    const cy = VB_H / 2;
+    content = `
+      <circle class="mirror-glow" cx="${cx}" cy="${cy}" r="${r+4+facetW}" fill="none" stroke="${glowColor}" stroke-width="${hasLight?6:0}" opacity="${hasLight?0.7:0}" filter="url(#ledGlow)" />
+      <circle class="mirror-frame" cx="${cx}" cy="${cy}" r="${r+facetW}" fill="none" stroke="url(#bevelGrad)" stroke-width="${facetW}" />
+      <circle class="mirror-body" cx="${cx}" cy="${cy}" r="${r}" fill="url(#glassGrad)" stroke="#2a3a4e" stroke-width="1" />
+      <circle cx="${cx-r*0.2}" cy="${cy-r*0.25}" r="${r*0.3}" fill="url(#windowGrad)" opacity="0.5" />
+      <circle cx="${cx+r*0.3}" cy="${cy-r*0.15}" r="${r*0.22}" fill="url(#windowGrad)" opacity="0.3" />
+      <ellipse cx="${cx}" cy="${cy}" rx="${r}" ry="${r}" fill="url(#glareGrad)" opacity="0.8" />
+      <ellipse cx="${cx}" cy="${cy}" rx="${r}" ry="${r}" fill="url(#cornerGlow)" />
+      <ellipse cx="${cx}" cy="${cy+r*0.25}" rx="${r*0.7}" ry="${r*0.5}" fill="url(#floorGrad)" opacity="0.6" />
+    `;
+  } else if (shape === 'oval') {
+    const aspect = w / h;
+    const fit = fitBox(aspect);
+    const rx = fit.w / 2;
+    const ry = fit.h / 2;
+    const cy = VB_H / 2;
+    content = `
+      <ellipse class="mirror-glow" cx="${cx}" cy="${cy}" rx="${rx+4+facetW}" ry="${ry+4+facetW}" fill="none" stroke="${glowColor}" stroke-width="${hasLight?6:0}" opacity="${hasLight?0.7:0}" filter="url(#ledGlow)" />
+      <ellipse class="mirror-frame" cx="${cx}" cy="${cy}" rx="${rx+facetW}" ry="${ry+facetW}" fill="none" stroke="url(#bevelGrad)" stroke-width="${facetW}" />
+      <ellipse class="mirror-body" cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="url(#glassGrad)" stroke="#2a3a4e" stroke-width="1" />
+      <ellipse cx="${cx-rx*0.2}" cy="${cy-ry*0.3}" rx="${rx*0.35}" ry="${ry*0.3}" fill="url(#windowGrad)" opacity="0.5" />
+      <ellipse cx="${cx+rx*0.3}" cy="${cy-ry*0.15}" rx="${rx*0.25}" ry="${ry*0.22}" fill="url(#windowGrad)" opacity="0.3" />
+      <ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="url(#glareGrad)" opacity="0.8" />
+      <ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="url(#cornerGlow)" />
+      <ellipse cx="${cx}" cy="${cy+ry*0.35}" rx="${rx*0.7}" ry="${ry*0.5}" fill="url(#floorGrad)" opacity="0.6" />
+    `;
+  } else if (shape === 'semicircle') {
+    const aspect = w / h;
+    const fit = fitBox(aspect);
+    let boxW = fit.w;
+    let boxH = fit.h;
+    const boxX = (VB_W - boxW) / 2;
+    let boxY = (VB_H - boxH) / 2;
+    let r = boxH / 2;
+    let rectW = boxW - r;
+    if (rectW < 0) {
+      r = boxW;
+      boxH = 2 * r;
+      boxY = (VB_H - boxH) / 2;
+      rectW = 0;
+    }
+    const pathMain = `M ${boxX+r} ${boxY} A ${r} ${r} 0 0 0 ${boxX} ${boxY+r} A ${r} ${r} 0 0 0 ${boxX+r} ${boxY+boxH} L ${boxX+boxW} ${boxY+boxH} L ${boxX+boxW} ${boxY} Z`;
+    const pathGlow = `M ${boxX+r} ${boxY-facetW} A ${r+facetW} ${r+facetW} 0 0 0 ${boxX-facetW} ${boxY+r} A ${r+facetW} ${r+facetW} 0 0 0 ${boxX+r} ${boxY+boxH+facetW} L ${boxX+boxW+facetW} ${boxY+boxH+facetW} L ${boxX+boxW+facetW} ${boxY-facetW} Z`;
+    content = `
+      <path class="mirror-glow" d="${pathGlow}" fill="none" stroke="${glowColor}" stroke-width="${hasLight?6:0}" opacity="${hasLight?0.7:0}" filter="url(#ledGlow)" />
+      <path class="mirror-frame" d="${pathMain}" fill="none" stroke="url(#bevelGrad)" stroke-width="${facetW}" />
+      <path class="mirror-body" d="${pathMain}" fill="url(#glassGrad)" stroke="#2a3a4e" stroke-width="1" />
+      <ellipse cx="${boxX+boxW-rectW*0.5}" cy="${boxY+boxH*0.3}" rx="${Math.max(1, rectW*0.3)}" ry="${boxH*0.22}" fill="url(#windowGrad)" opacity="0.5" />
+      <ellipse cx="${boxX+boxW-rectW*0.2}" cy="${boxY+boxH*0.55}" rx="${Math.max(1, rectW*0.15)}" ry="${boxH*0.18}" fill="url(#windowGrad)" opacity="0.3" />
+      <path d="M ${boxX} ${boxY} L ${boxX+boxW} ${boxY+boxH} L ${boxX+boxW} ${boxY+boxH*0.6} L ${boxX} ${boxY} Z" fill="url(#glareGrad)" opacity="0.8" />
+      <path d="${pathMain}" fill="url(#cornerGlow)" />
+      <path d="M ${boxX+r} ${boxY+boxH*0.6} L ${boxX+r} ${boxY+boxH} A ${r} ${r} 0 0 0 ${boxX} ${boxY+r} A ${r} ${r} 0 0 0 ${boxX+r*0.5} ${boxY+boxH*0.75} Z" fill="url(#floorGrad)" opacity="0.5" />
+      <rect x="${boxX+r}" y="${boxY+boxH*0.6}" width="${Math.max(0, rectW)}" height="${boxH*0.4}" fill="url(#floorGrad)" opacity="0.5" />
+    `;
+  } else if (shape === 'double' || shape === 'semidouble') {
+    const h2 = parseFloat(document.getElementById('h2').value) || 60;
+    const totalH = parseFloat(h) + parseFloat(h2);
+    const aspect = parseFloat(w) / totalH;
+    let bw, bh;
+    if (aspect >= 1) {
+      bw = AVAIL_W; bh = AVAIL_W / aspect;
+      if (bh > AVAIL_H) { bh = AVAIL_H; bw = AVAIL_H * aspect; }
+    } else {
+      bh = AVAIL_H; bw = AVAIL_H * aspect;
+      if (bw > AVAIL_W) { bw = AVAIL_W; bh = AVAIL_W / aspect; }
+    }
+    const boxX = (VB_W - bw) / 2;
+    const boxY = (VB_H - bh) / 2;
+    const ratio = h / totalH;
+    const topH = bh * ratio;
+    const botH = bh - topH;
+    const gap = 4;
+    const rx = 4;
+    const topY = boxY;
+    const botY = boxY + topH + gap;
+
+    if (hasLight) {
+      content = '<rect x="' + (boxX - 8) + '" y="' + (topY - 8) + '" width="' + (bw + 16) + '" height="' + (topH + 8) + '" rx="' + (rx+5) + '" fill="none" stroke="' + glowColor + '" stroke-width="6" opacity="0.8" filter="url(#ledGlow)" />';
+      content += '<rect x="' + (boxX - 8) + '" y="' + (botY - 8) + '" width="' + (bw + 16) + '" height="' + (botH + 8) + '" rx="' + (rx+5) + '" fill="none" stroke="' + glowColor + '" stroke-width="6" opacity="0.8" filter="url(#ledGlow)" />';
+    }
+    content += '<rect x="' + boxX + '" y="' + topY + '" width="' + bw + '" height="' + topH + '" rx="' + rx + '" fill="url(#glassGrad)" stroke="#2a3a4e" stroke-width="1" />';
+    content += '<rect x="' + boxX + '" y="' + botY + '" width="' + bw + '" height="' + botH + '" rx="' + rx + '" fill="url(#glassGrad)" stroke="#2a3a4e" stroke-width="1" />';
+  }
+
+  const defs = svg.querySelector('defs');
+  svg.innerHTML = '';
+  if (defs) svg.appendChild(defs);
+  svg.insertAdjacentHTML('beforeend', content);
+}
+
+function pickShape(shape, el) {
+  state.shape = shape;
+  const parent = el.parentNode;
+  parent.querySelectorAll('.shape-card').forEach(c => c.classList.remove('active'));
+  el.classList.add('active');
+
+  const fieldH = document.getElementById('fieldH');
+  const fieldW = document.getElementById('fieldW');
+  const labelW = document.getElementById('labelW');
+  const labelH = document.getElementById('labelH');
+  const inputW = document.getElementById('w');
+  const inputH = document.getElementById('h');
+
+  inputH.disabled = false;
+  inputH.style.opacity = '1';
+
+  if (shape === 'circle') {
+    fieldH.classList.add('hidden');
+    labelW.innerHTML = 'Диаметр <span class="unit">см</span>';
+    inputW.value = 90;
+    inputH.value = 90;
+  } else if (shape === 'double' || shape === 'semidouble') {
+    fieldH.classList.remove('hidden');
+    fieldW.classList.remove('hidden');
+    labelW.innerHTML = 'Ширина <span class="unit">см</span>';
+    labelH.innerHTML = 'Высота верхней <span class="unit">см</span>';
+    inputW.value = 80;
+    inputH.value = 160;
+    document.getElementById('h2').value = 60;
+    document.getElementById('w2').value = 80;
+  } else if (shape === 'oval') {
+    fieldH.classList.remove('hidden');
+    fieldW.classList.remove('hidden');
+    labelW.innerHTML = 'Ширина <span class="unit">см</span>';
+    labelH.innerHTML = 'Высота <span class="unit">см</span>';
+    inputW.value = 80;
+    inputH.value = 180;
+  } else if (shape === 'semicircle') {
+    fieldH.classList.remove('hidden');
+    fieldW.classList.remove('hidden');
+    labelW.innerHTML = 'Ширина <span class="unit">см</span>';
+    labelH.innerHTML = 'Высота <span class="unit">см</span>';
+    inputW.value = 80;
+    inputH.value = 180;
+  } else {
+    fieldH.classList.remove('hidden');
+    fieldW.classList.remove('hidden');
+    labelW.innerHTML = 'Ширина <span class="unit">см</span>';
+    labelH.innerHTML = 'Высота <span class="unit">см</span>';
+    inputW.value = 80;
+    inputH.value = 180;
+  }
+
+  onSizeInput();
+  updPreview();
+}
+
+function setLight(on, btn) {
+  state.light = on;
+  document.getElementById('btnLightYes').classList.toggle('active', on);
+  document.getElementById('btnLightNo').classList.toggle('active', !on);
+  const wrap = document.getElementById('mirrorWrap');
+  wrap.classList.toggle('has-light', on);
+  renderMirrorSvg();
+  const opts = document.getElementById('lightOpts');
+  opts.style.display = on ? 'block' : 'none';
+  opts.style.animation = on ? 'slideUp 0.4s ease' : 'none';
+}
+
+function pick(group, val, el) {
+  state[group] = val;
+  const parent = el.parentNode;
+  parent.querySelectorAll('.opt-card').forEach(c => c.classList.remove('active'));
+  el.classList.add('active');
+
+  if (group === 'clr') {
+    renderMirrorSvg();
+    document.querySelector('.preview-box').scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+  if (group === 'facet') {
+    renderMirrorSvg();
+    const info = document.getElementById('edgeInfo');
+    if (val === 'none') {
+      info.innerHTML = '✓ Обработка от пореза включена';
+      info.style.color = 'var(--text-secondary)';
+    } else {
+      info.innerHTML = '✓ Фацет ' + val + ' мм — обработка от пореза не требуется';
+      info.style.color = 'var(--accent)';
+    }
+  }
+}
+
+function toggleCheck(el, id) {
+  state[id] = !state[id];
+  el.classList.toggle('active', state[id]);
+}
+
+function fmt(n) { return Math.round(n).toLocaleString('ru-RU'); }
+
+function calcGeometry() {
+  const w = parseFloat(document.getElementById('w').value) || 0;
+  const h = parseFloat(document.getElementById('h').value) || 0;
+  const shape = state.shape;
+
+  let area, per, maxD;
+
+  if (shape === 'rect') {
+    area = (w * h) / 10000;
+    per = 2 * (w + h) / 100;
+    maxD = Math.max(w, h);
+  } else if (shape === 'circle') {
+    const d = w;
+    area = Math.PI * (d/2) * (d/2) / 10000;
+    per = Math.PI * d / 100;
+    maxD = d;
+  } else if (shape === 'oval') {
+    area = (w * h) / 10000;
+    per = 2 * (w + h) / 100;
+    maxD = Math.max(w, h);
+  } else if (shape === 'semicircle') {
+    const r = h / 2;
+    const rectW = Math.max(0, w - r);
+    area = (rectW * h + Math.PI * r * r / 2) / 10000;
+    per = (h + rectW * 2 + Math.PI * r) / 100;
+    maxD = Math.max(w, h);
+  } else if (shape === 'double' || shape === 'semidouble') {
+    const h2 = parseFloat(document.getElementById('h2').value) || 0;
+    const w2 = parseFloat(document.getElementById('w2').value) || 0;
+    area = (w * h + w2 * h2) / 10000;
+    per = (2 * (w + h) + 2 * (w2 + h2)) / 100;
+    maxD = Math.max(w, h, w2, h2);
+  }
+
+  return { area, per, maxD };
+}
+
+function calc() {
+  const w = parseFloat(document.getElementById('w').value) || 0;
+  const h = parseFloat(document.getElementById('h').value) || 0;
+
+  if (w < 40 || (state.shape !== 'circle' && h < 40)) { alert('Минимальный размер — 40 см'); return; }
+  if (w > 3210 || h > 2250) { alert('Максимальный размер — 3210×2250 мм'); return; }
+
+  const geo = calcGeometry();
+  const area = geo.area;
+  const per = geo.per;
+  const maxD = geo.maxD;
+
+  let k;
+  if (state.shape === 'rect') {
+    if ((h > 239 && w > 89) || (h > 249 && w > 89)) {
+      k = state.light ? 2.85 : 2.85;
+    } else {
+      k = state.light ? 2.5 : 2.0;
+    }
+  } else if (state.shape === 'double' || state.shape === 'semidouble') {
+    k = state.light ? 3.0 : 2.3;
+  } else {
+    k = state.light ? 3.0 : 2.3;
+  }
+
+  const costMirror = area * 1600;
+  const costEdge = (state.facet === 'none') ? (per * 150) : 0;
+  const costLED = state.light ? (Math.ceil(per / 5) * 500) : 0;
+  const costBlock = state.light ? 600 : 0;
+  const costSwitch = state.light ? 500 : 0;
+  const costCorner = state.light ? (Math.max(per, 6) * 80) : 0;
+  const costCornerDel = state.light ? 700 : 0;
+  const costDelZ = maxD >= 200 ? 500 : 0;
+  const facetPrices = { 'none': 0, '10': 180, '20': 210, '25': 260 };
+  const costFacet = (facetPrices[state.facet] || 0) * per;
+  const costFilm = state.film ? (50 * area) : 0;
+  const costHeat = state.heat ? 2000 : 0;
+  const installArea = state.shape === 'double' ? ((w * (h + (parseFloat(document.getElementById('h2').value) || 0))) / 10000) : (state.shape === 'circle' || state.shape === 'oval' || state.shape === 'semicircle') ? ((w * h) / 10000) : area;
+  const costInstall = state.install ? (state.light ? (roundUp500(installArea * 1500) + 500) : roundUp500(installArea * 1500)) : 0;
+
+  const price = Math.round((costMirror + costEdge) * k + costLED + costBlock + costSwitch + costCorner + costCornerDel + costDelZ + costFacet + costFilm + costHeat + costInstall);
+
+  let sizeText = '';
+  if (state.shape === 'circle') {
+    sizeText = 'Ø ' + w + ' см · ' + SHAPE_NAMES[state.shape];
+  } else if (state.shape === 'double') {
+    const h2 = parseFloat(document.getElementById('h2').value) || 0;
+    sizeText = h + '+' + h2 + ' × ' + w + ' см · ' + SHAPE_NAMES[state.shape];
+  } else if (state.shape === 'semidouble') {
+    const h2 = parseFloat(document.getElementById('h2').value) || 0;
+    sizeText = h + '+' + h2 + ' × ' + w + ' см · ' + SHAPE_NAMES[state.shape];
+  } else {
+    sizeText = h + ' × ' + w + ' см · ' + SHAPE_NAMES[state.shape];
+  }
+  document.getElementById('r-size').textContent = sizeText + (state.light ? ' · С подсветкой' : ' · Без подсветки');
+
+  const sumEl = document.getElementById('r-sum');
+  sumEl.innerHTML = '<span class="currency">₽</span>' + fmt(price);
+
+  let inc = '<strong>В стоимость включено:</strong>';
+  inc += '<div class="row"><span>• Зеркало (' + SHAPE_NAMES[state.shape].toLowerCase() + ')</span></div>';
+  if (state.facet === 'none') {
+    inc += '<div class="row"><span>• Обработка кромки от пореза</span></div>';
+  } else {
+    inc += '<div class="row"><span>• Фацет ' + state.facet + ' мм</span></div>';
+  }
+  if (state.film) inc += '<div class="row"><span>• Бронеплёнка</span></div>';
+  if (state.light) {
+    inc += '<div class="row"><span>• LED-подсветка</span></div>';
+    inc += '<div class="row"><span>• Блок питания + выключатель</span></div>';
+    inc += '<div class="row"><span>• Алюминиевый каркас из уголка 1,5 мм</span></div>';
+  }
+  if (state.heat) inc += '<div class="row"><span>• Подогрев (антипот)</span></div>';
+  if (costDelZ > 0) {
+    inc += '<div class="row"><span>• Доставка зеркала</span></div>';
+  } else {
+    inc += '<div class="row"><span>• Доставка по Ставрополю — бесплатно</span></div>';
+  }
+  if (state.install) inc += '<div class="row"><span>• Установка зеркала — ' + fmt(costInstall) + ' ₽</span></div>';
+
+  document.getElementById('r-inc').innerHTML = inc;
+  document.getElementById('r-note').textContent = 'Срок изготовления — от 2 дней до недели. Замер бесплатно.';
+  let ctaText = '';
+  if (state.shape === 'double' || state.shape === 'semidouble') {
+    const h2 = parseFloat(document.getElementById('h2').value) || 0;
+    const shapeName = state.shape === 'double' ? 'зеркало из двух частей' : 'полукруг из двух частей';
+    ctaText = 'Здравствуйте! Хочу заказать ' + shapeName + ' ' + h + '+' + h2 + '×' + w + ' см. Рассчитали стоимость: ' + fmt(price) + ' ₽.';
+  } else {
+    ctaText = 'Здравствуйте! Хочу заказать ' + SHAPE_NAMES[state.shape].toLowerCase() + ' зеркало ' + (state.shape==='circle'?'Ø'+w : h+'×'+w) + ' см. Рассчитали стоимость: ' + fmt(price) + ' ₽.';
+  }
+  document.getElementById('r-cta').href = 'https://max.ru/u/f9LHodD0cOJCsHfbfog1RuUGjeMCEw_wI5D3w-uzWYe4wj6KqPXR9YOSHA8?text=' + encodeURIComponent(ctaText);
+  document.getElementById('r-wa').href = 'https://wa.me/message/IY4WGJCN2M3UI1?text=' + encodeURIComponent(ctaText);
+
+  const res = document.getElementById('res');
+  res.classList.add('show');
+  res.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+
+// Initialize
+updPreview();
+setLight(true, document.getElementById('btnLightYes'));
+</script>
+</body>
+</html>
