@@ -1317,6 +1317,15 @@ header .tagline {
         <span class="price">50 ₽/м²</span>
         <div class="check-circle"></div>
       </div>
+      <div class="check-card" onclick="toggleCheck(this,'floatingLight')" id="cardFloatingLight">
+        <span style="font-size:20px;opacity:0.6">&#9632;</span>
+        <div class="info">
+          <div class="name">Парящая подсветка</div>
+          <div class="desc">Удаление амальгамы сзади зеркала</div>
+        </div>
+        <span class="price">1 600 ₽/м²</span>
+        <div class="check-circle"></div>
+      </div>
       <div class="check-card" onclick="toggleCheck(this,'heat')" id="cardHeat">
         <span style="font-size:20px;opacity:0.6">&#9632;</span>
         <div class="info">
@@ -1428,6 +1437,7 @@ let state = {
   clr: 'warm',
   facet: 'none',
   film: false,
+  floatingLight: false,
   heat: false,
   install: false
 };
@@ -1851,10 +1861,11 @@ function calc() {
   const costFacet = (facetPrices[state.facet] || 0) * per;
   const costFilm = state.film ? (50 * area) : 0;
   const costHeat = state.heat ? 2000 : 0;
+  const costFloatingLight = state.floatingLight ? area * 1600 : 0;
   const installArea = state.shape === 'double' ? ((w * (h + (parseFloat(document.getElementById('h2').value) || 0))) / 10000) : (state.shape === 'circle' || state.shape === 'oval' || state.shape === 'semicircle') ? ((w * h) / 10000) : area;
   const costInstall = state.install ? (state.light ? (roundUp500(installArea * 1500) + 500) : roundUp500(installArea * 1500)) : 0;
 
-  const price = Math.round((costMirror + costEdge) * k + costLED + costBlock + costSwitch + costCorner + costCornerDel + costDelZ + costFacet + costFilm + costHeat + costInstall);
+  const price = Math.round((costMirror + costEdge) * k + costLED + costBlock + costSwitch + costCorner + costCornerDel + costDelZ + costFacet + costFilm + costHeat + costInstall + costFloatingLight);
 
   let sizeText = '';
   if (state.shape === 'circle') {
@@ -1881,6 +1892,7 @@ function calc() {
     inc += '<div class="row"><span>• Фацет ' + state.facet + ' мм</span></div>';
   }
   if (state.film) inc += '<div class="row"><span>• Бронеплёнка</span></div>';
+  if (state.floatingLight) inc += '<div class="row"><span>• Парящая подсветка — удаление амальгамы сзади зеркала (' + area.toFixed(2) + ' м² × 1 600 ₽/м² = ' + fmt(costFloatingLight) + ' ₽)</span></div>';
   if (state.light) {
     inc += '<div class="row"><span>• LED-подсветка</span></div>';
     inc += '<div class="row"><span>• Блок питания + выключатель</span></div>';
